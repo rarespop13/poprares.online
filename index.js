@@ -11,7 +11,6 @@ buton.addEventListener("click", () => {
     if (temaCurenta === "light") document.documentElement.removeAttribute("data-theme");
     else document.documentElement.setAttribute("data-theme", "light");
 });
-
 document.addEventListener("DOMContentLoaded", function () {
     const logo = document.getElementById("pr");
 
