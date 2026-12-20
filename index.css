@@ -291,6 +291,8 @@ button:hover{
 }
 .boxes{
     display: flex;
+    justify-content: flex-start;
+    overflow-x: auto;
 }
 #proj1{
     width: 500px;
@@ -307,6 +309,7 @@ button:hover{
     overflow: hidden;
     transition: border-color 0.3s ease;
     box-shadow: rgba(0, 0, 0, 0.507) 0px 4px 16px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px;
+    flex-shrink: 0;
 }
 #proj1:hover {
     border: 2px solid var(--highlight);
@@ -345,6 +348,7 @@ button:hover{
     overflow: hidden;
     transition: border-color 0.3s ease;
     box-shadow: rgba(0, 0, 0, 0.507) 0px 4px 16px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px;
+    flex-shrink: 0;
 }
 #urmeaza:hover {
     border: 2px solid var(--highlight);
