@@ -178,7 +178,7 @@ button:hover{
 #descriere:hover{
     transform: scale(1.01);
 }
-#subtitlu {
+#subtitlu{
     text-align: left;
     color: var(--primary2);
     font-size: 1.6rem;
@@ -212,7 +212,7 @@ button:hover{
 #skill{
     text-align: left;
     color: var(--primary);
-    font-size: 50px;
+    font-size: 3rem;
 }
 .grid{
     width: 100%;
@@ -223,7 +223,7 @@ button:hover{
 .skill{
     width: 120px;
     height: 75px;
-    font-size: 30px;
+    font-size: 1.8rem;
     color: var(--text);
     margin-top: 1%;
     text-align: center;
@@ -313,14 +313,14 @@ button:hover{
 #proj1 h1 {
     padding: 0px 24px;
     text-align: left;
-    font-size: 40px;
+    font-size: 2.3rem;
     margin-bottom: 0px;
     color: var(--primary2);
 }
 #proj1 p {
     padding: 0px 24px;
     text-align: left;
-    font-size: 20px;
+    font-size: 1.2rem;
     margin-bottom: 0px;
     color: var(--text-muted);
 }
@@ -352,14 +352,14 @@ button:hover{
 #urmeaza h1 {
     padding: 0px 24px;
     text-align: left;
-    font-size: 40px;
+    font-size: 2.3rem;
     margin-bottom: 0px;
     color: var(--primary2);
 }
 #urmeaza p {
     padding: 0px 24px;
     text-align: left;
-    font-size: 20px;
+    font-size: 1.2rem;
     margin-bottom: 0px;
     color: var(--text-muted);
 }
@@ -376,14 +376,14 @@ button:hover{
 }
 #contact{
     color: var(--bara3);
-    font-size: 75px;
+    font-size: 4rem;
 }
 .contact{
     margin-top: 5%;
 }
 #email{
     color: var(--text);
-    font-size: 40px;
+    font-size: 2.5rem;
     margin-top: -3%;
 }
 .contact2{
@@ -397,7 +397,7 @@ button:hover{
 .icon{
     width: 120px;
     height: 75px;
-    font-size: 40px;
+    font-size: 2.6rem;
     color: var(--text);
     margin-top: 4%;
     margin-right: 3%;
@@ -451,9 +451,9 @@ button:hover{
         justify-content: center;
     }
     #container{margin-left: 0;}
-    #skills{margin-left: 0;}
-    #prct{margin-left: 0;}
-    #contact-sct{margin-left: 0;}
+    #skills{margin-left: 15%;}
+    #prct{margin-left: 13%;}
+    #contact-sct{margin-left: 13%;}
     #pr{display: none;}
     #nav {
         position: fixed;
@@ -531,13 +531,11 @@ button:hover{
         font-size: 1em;
     }
     #subtitlu {
-        font-size: 22px;
         line-height: 1.6;
         margin: 0;
     }
     #skill {
-        font-size: 38px;
-        margin-left: 12%;
+        font-size: 2.5rem;
     }
     .grid {
         width: 85%;
@@ -549,14 +547,19 @@ button:hover{
     }
     .skill {
         width: 100%;
-        font-size: 24px;
         margin: 0;
         box-sizing: border-box;
     }
     #proiecte{
+        margin-left: -12%;
         width: 100%;
-        font-size: 2rem;
-        margin-left: 2%;
+        font-size: 2.5rem;
+    }
+    .proiecte h1::before {
+        display: none;
+    }
+    .proiecte h1::after {
+        display: none;
     }
     .boxes {
         position: relative;
@@ -582,13 +585,12 @@ button:hover{
     }
     #proj1 h1 {
         padding: 0 20px;
-        font-size: 30px;
+        font-size: 1.8rem;
         margin-top: 15px;
     }
 
     #proj1 p {
         padding: 0 20px;
-        font-size: 17px;
         line-height: 1.5;
         margin-top: 10px;
     }
@@ -609,18 +611,16 @@ button:hover{
     }
     #urmeaza h1 {
         padding: 0 20px;
-        font-size: 30px;
+        font-size: 1.8rem;
         margin-top: 15px;
     }
     #urmeaza p {
         padding: 0 20px;
-        font-size: 17px;
         line-height: 1.5;
         margin-top: 10px;
     }
     #ctc {
         width: 90%;
-        margin-top: 20%;
         margin-left: 5%;
     }
     .contact {
@@ -629,14 +629,14 @@ button:hover{
         margin-left: 5%;
     }
     #contact {
-        font-size: 3rem;
-        margin-top: 5%;
+        font-size: 2.5rem;
         margin-bottom: 0;
         word-break: break-word;
     }
     #email {
         color: var(--text);
-        font-size: 20px;
+        margin-top: 2%;
+        font-size: 0.9rem;
         word-break: break-word;
         line-height: 1.5;
     }
@@ -650,19 +650,17 @@ button:hover{
         width: 70px;
         height: 65px;
         margin: 0;
-        font-size: 30px;
+        font-size: 1.8rem;
         flex-shrink: 0;
     }
     #ctc2 {
-        width: 90%;
+        width: 105vw;
         height: 2px;
         margin-top: 20%;
-        margin-left: 5%;
+        margin-left: -15%;
         box-sizing: border-box;
     }
-    #foot{margin-left: 0;flex-direction: column;gap: 0px;}
-    #stanga{margin-left: 2%;}
-    #dreapta{margin-left: 2%;margin-top: -1%;}
+    #stanga{margin-left: 10%;}
 }
 @media (orientation:landscape) and (max-width:1200px){
     body {  
