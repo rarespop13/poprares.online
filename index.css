@@ -602,14 +602,15 @@ button:hover{
     }
     #proj1 {
         width: 100%;
-        height: 380px;
+        height: auto;
         display: flex;
         margin: 0;
         align-items: center;
         box-sizing: border-box;
     }
     #proiect1 {
-        width: 100%;
+        margin-top: 5%;
+        width: 90%;
         height: auto;
         object-fit: cover;
         box-sizing: border-box;
@@ -619,11 +620,25 @@ button:hover{
         font-size: 1.8rem;
         margin-top: 15px;
     }
-
     #proj1 p {
         padding: 0 20px;
         line-height: 1.5;
         margin-top: 10px;
+    }
+    #proj1 p{
+        font-size: 1rem;
+        width: 100%;
+        display: flex;
+        margin: 0;
+        align-items: center;
+        box-sizing: border-box;
+    }
+    #proiect2 {
+        margin-top: 5%;
+        width: 90%;
+        height: auto;
+        object-fit: cover;
+        box-sizing: border-box;
     }
     #urmeaza {
         width: 100%;
