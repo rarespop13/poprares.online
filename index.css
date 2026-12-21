@@ -51,7 +51,8 @@
 body {
     background-color: var(--bg-dark);
     margin: 0;
-    height: 100dvh;
+    min-height: 100dvh;
+    height: auto;
     font-family: 'Google sans', sans-serif;
     display: flex;
     flex-direction: row;
@@ -93,6 +94,7 @@ body::-webkit-scrollbar {
     margin-left: 5%;
     cursor: pointer;
 }
+.mobile{display: none;}
 .barr{
     justify-content: center;
     background: var(--bara3);
@@ -465,6 +467,19 @@ button:hover{
     #prct{margin-left: 13%;}
     #contact-sct{margin-left: 13%;}
     #pr{display: none;}
+    .mobile{display: block;}
+    .desktop {
+        display: none;
+    }
+    .mobile {
+        top: 15px;
+        left: 15px;
+        right: auto;
+        bottom: auto;
+        margin: 0;
+        font-size: 1.2rem;
+        color: var(--button);
+    }
     #nav {
         position: fixed;
         top: 10px;
@@ -561,7 +576,7 @@ button:hover{
         box-sizing: border-box;
     }
     #proiecte{
-        margin-left: -12%;
+        margin-left: 0;
         width: 100%;
         font-size: 2.5rem;
     }
@@ -992,6 +1007,3 @@ button:hover{
         margin: 0;
     }
 }
-
-
-
