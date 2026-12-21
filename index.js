@@ -13,11 +13,22 @@ buton.addEventListener("click", () => {
 });
 document.addEventListener("DOMContentLoaded", function () {
     const logo = document.getElementById("pr");
-
     logo.addEventListener("click", function () {
         window.scrollTo({
             top: 0,
             behavior: "smooth"
         });
     });
+});
+document.addEventListener("DOMContentLoaded", function () {
+    const logo2 = document.getElementById("pr-mobile");
+
+    if (logo2) {
+        logo2.addEventListener("click", function () {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    }
 });
