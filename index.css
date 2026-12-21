@@ -9,6 +9,7 @@
     --border2: hsl(0, 6%, 19%);
     --primary: hsl(143 39% 62%);
     --primary2: hsl(143 39% 62%);
+    --primary3: hsl(144, 24%, 41%);
     --info: hsla(111, 34%, 48%, 0.662);
     --bara: hsl(145, 100%, 39%);
     --bara2: rgb(70, 179, 70);
@@ -22,6 +23,7 @@
     --scroll: white;
     --skill: rgba(255, 255, 255, 0.125);
     --bara3: hsl(143, 52%, 49%);
+    --scrollbar: white;
 }
 [data-theme="light"]{
     --bg-dark: #F1F8F3;
@@ -34,6 +36,7 @@
     --border2: hsl(0, 1%, 70%);
     --primary: hsl(145, 100%, 39%);
     --primary2: hsl(145, 100%, 27%);
+    --primary3: hsl(143, 65%, 73%);
     --info: hsl(111, 91%, 38%);
     --bara: hsl(143 39% 62%);
     --skl: hsl(0, 1%, 34%);
@@ -45,9 +48,8 @@
     --scroll: hsl(0, 0%, 100%);
     --skill: rgba(0, 0, 0, 0.342);
     --bara3: hsl(145, 100%, 39%);
-    
+    --scrollbar: rgb(44, 44, 44);
 }   
-
 body {
     background-color: var(--bg-dark);
     margin: 0;
@@ -93,6 +95,9 @@ body::-webkit-scrollbar {
     position: relative;
     margin-left: 5%;
     cursor: pointer;
+}
+#pr:hover{
+    color: var(--primary3);
 }
 .mobile{display: none;}
 .barr{
@@ -380,8 +385,21 @@ button:hover{
     margin-bottom: 0px;
     color: var(--text-muted);
 }
+.boxes::-webkit-scrollbar {
+    height: 8px;
+}
 
+.boxes::-webkit-scrollbar-track {
+    background: transparent;
+}
 
+.boxes::-webkit-scrollbar-thumb {
+    background: var(--alb-inschis);
+    border-radius: 15px;
+}
+.boxes::-webkit-scrollbar-thumb:hover {
+    background: var(--scrollbar);
+}
 #contact-sct{margin-left: 20%;width: 75%;}
 #ctc{
     margin-top: 7%;
