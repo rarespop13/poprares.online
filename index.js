@@ -20,15 +20,16 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     });
 });
-document.addEventListener("DOMContentLoaded", function () {
+document.addEventListener("DOMContentLoaded", () => {
     const logo2 = document.getElementById("pr-mobile");
-
-    if (logo2) {
-        logo2.addEventListener("click", function () {
-            window.scrollTo({
-                top: 0,
-                behavior: "smooth"
-            });
+    logo2.addEventListener("click", () => {
+        document.documentElement.scrollTo({
+            top: 0,
+            behavior: "smooth"
         });
-    }
+        document.body.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
 });
