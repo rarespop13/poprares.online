@@ -300,6 +300,8 @@ button:hover{
     display: flex;
     justify-content: flex-start;
     overflow-x: auto;
+    box-shadow: rgba(243, 243, 247, 0.1) 0px 4px 16px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px;
+    padding     : 15px;
 }
 #proj1{
     width: 500px;
