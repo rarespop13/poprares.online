@@ -392,6 +392,7 @@ button:hover{
     margin-bottom: 0px;
     color: var(--text-muted);
 }
+#actuaizareTel{display: none;}
 .boxes::-webkit-scrollbar {
     height: 8px;
 }
@@ -690,6 +691,7 @@ button:hover{
         margin-top: 10px;
     }
     #actuaizareDesk{display: none;}
+    #actuaizareTel{display: block;}
     #ctc {
         width: 90%;
         margin-left: 5%;
