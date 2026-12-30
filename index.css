@@ -158,57 +158,62 @@ button:hover{
     padding: 0%;
 }
 #container {
-    width: 85%;
+    width: 70%;
     margin-top: 7%;
     margin-left: 10%;
     display: flex;
     flex-direction: row;
+    align-items: center;
+    gap: 3rem;
 }
 #descriere {
-    flex: 1;
+    flex: 0 0 55%;
     min-width: 0;
     box-sizing: border-box;
+    height: auto;
+    align-self: stretch;
     text-align: center;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     background-color: var(--bg-light);
-    border: 2px solid var(--border);
-    border-radius: 24px;
-    padding: 25px;
-    transition: transform 0.9s ease;
+    border: 0.1rem solid var(--border);
+    border-radius: 1.25rem;
+    padding: 1.5rem;
+    transition: transform 0.3s ease;
+    margin-left: 6.7%;
 }
-#descriere a{
+#descriere a {
     text-decoration: none;
     color: var(--text);
-    font-size: 20px;
+    font-size: 1rem;
 }
-#descriere:hover{
-    transform: scale(1.01);
+#descriere:hover {
+    transform: scale(1.005);
 }
-#subtitlu{
+#subtitlu {
     text-align: left;
     color: var(--primary2);
-    font-size: 1.6rem;
+    font-size: 1.5rem;
+    line-height: 1.5;
 }
 .portret {
-    flex: 1;
+    flex: 0 0 25%;
     min-width: 0;
     color: var(--bara);
     text-align: center;
-    width: 75%;
+    margin-left: 15%;
 }
 #eu {
-    width: 50%;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
     object-fit: cover;
-    border: 2px solid var(--border);
-    border-radius: 24px;
-    transition: transform 0.5s ease;
+    border: 0.1rem solid var(--border);
+    border-radius: 1.25rem;
+    transition: transform 0.3s ease;
     background-color: var(--bg-light);
-}
-.portret:hover{
-    color: var(--highlight);
 }
 #eu:hover{
     transform: scale(1.01);
@@ -562,7 +567,6 @@ button:hover{
         position: relative;
         order: -1;
         width: 60%;
-        margin-left: 15%;
         margin-top: 38%;
         margin-bottom: 15%;
     }
@@ -574,7 +578,6 @@ button:hover{
         width: 100%;
         height: auto;
         padding: 30px 25px;
-        margin-left: 15%;
         margin-bottom: 5%;
     }
     #descriere a {
@@ -686,6 +689,7 @@ button:hover{
         line-height: 1.5;
         margin-top: 10px;
     }
+    #actuaizareDesk{display: none;}
     #ctc {
         width: 90%;
         margin-left: 5%;
