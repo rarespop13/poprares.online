@@ -486,7 +486,6 @@ button:hover{
 }
 #stanga{margin-left: 22%;}
 #dreapta{margin-left: auto;margin-right: 7%;}
-
 @media (max-width: 768px){
     html, body {
         overflow-x: hidden;
@@ -709,7 +708,7 @@ button:hover{
     #email {
         color: var(--text);
         margin-top: 2%;
-        font-size: 0.9rem;
+        font-size: 1rem;
         word-break: break-word;
         line-height: 1.5;
     }
@@ -732,4 +731,17 @@ button:hover{
         box-sizing: border-box;
     }
     #stanga{margin-left: 10%;}
+}
+@media (max-width: 432px){
+    .contact2{
+        justify-content: center;
+        margin-left: 25%;
+    }
+}
+@media (max-width: 318px){
+    .contact2{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
 }
