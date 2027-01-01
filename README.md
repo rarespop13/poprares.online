@@ -1,5 +1,6 @@
 # Pop Rares - Site personal
 
+
 Sunt Rareș, elev pasionat de programare, dezvoltare web și tehnologie. Am creat acest site pentru a împărtăși câteva lucruri despre mine, pasiunile mele, proiectele la care lucrez și lucrurile pe care le învăț pe parcurs.
 
 Pe lângă programare, sunt pasionat și de fotbal și muzică.
